@@ -2,7 +2,7 @@
 
 An interactive, schematic map of the Atlántico coast between Bocas de Ceniza and the Puerto Velero spit (Colombia). Press play to watch the shoreline redraw itself year by year.
 
-**[▶ Open the live simulation](https://laurarestr.github.io/puerto-colombia-coast/)** (interface in Spanish)
+**[▶ Open the live simulation](https://laurarestr.github.io/puerto-colombia-coast/)** 
 
 ## What it shows
 
